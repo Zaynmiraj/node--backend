@@ -1,13 +1,13 @@
 {
-  "name": "xgrow-backend",
+  "name": "nimion-backend",
   "version": "1.0.0",
-  "description": "XGrow Backend API with TypeScript, Express, Prisma, Socket.io, and Redis",
+  "description": "Nimion Backend API with TypeScript, Express, Prisma, Socket.io, and Redis",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
-    "dev:nodemon": "nodemon",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
+    "dev:nodemon": "node init && nodemon",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio"
@@ -24,6 +24,7 @@
     "jsonwebtoken": "^9.0.2",
     "morgan": "^1.10.0",
     "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
     "nodemon": "^3.1.11",
     "redis": "^4.6.12",
     "socket.io": "^4.7.4",
