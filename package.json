@@ -4,10 +4,10 @@
   "description": "Nimion Backend API with TypeScript, Express, Prisma, Socket.io, and Redis",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
-    "dev:nodemon": "node init && nodemon",
-    "build": "node init && tsc",
-    "start": "node init && node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "dev:nodemon": "nodemon",
+    "build": "tsc",
+    "start": "dist/server.js",
     "prisma:generate": "prisma generate",
     "prisma:migrate": "prisma migrate dev",
     "prisma:studio": "prisma studio"
